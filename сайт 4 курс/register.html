@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Регистрация — Мастер05</title>
+
+    <link rel="stylesheet" href="code.css">
+</head>
+
+<body class="login-page">
+
+    <div class="login-box">
+
+        <h1>Регистрация</h1>
+
+        <p>Создайте аккаунт в Мастер05!</p>
+
+        <form id="registerForm">
+
+            <input
+                type="text"
+                id="registerName"
+                placeholder="Ваше имя"
+                required
+            >
+
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="Ваш Email"
+                required
+            >
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Придумайте пароль"
+                minlength="6"
+                required
+            >
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Повторите пароль"
+                minlength="6"
+                required
+            >
+
+            <button type="submit">
+                Зарегистрироваться
+            </button>
+
+        </form>
+
+        <a href="login.html">
+            ← Уже есть аккаунт? Войти
+        </a>
+
+        <a href="index.html">
+            ← Вернуться на главную
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
